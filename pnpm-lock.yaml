@@ -106,8 +106,8 @@ importers:
         specifier: ^4.1.0
         version: 4.1.0(@vitest/browser@4.1.0(vite@7.3.1(@types/node@24.19.4)(jiti@2.7.0)(lightningcss@1.33.0)(yaml@2.8.2))(vitest@4.1.0))(vitest@4.1.0)
       chromatic:
-        specifier: ^16.0.0
-        version: 16.0.0
+        specifier: ^18.19.1
+        version: 18.19.1
       eslint:
         specifier: ^9
         version: 9.39.2(jiti@2.7.0)(supports-color@7.2.0)
@@ -2196,20 +2196,8 @@ packages:
     resolution: {integrity: sha512-PAJdDJusoxnwm1VwW07VWwUN1sl7smmC3OKggvndJFadxxDRyFJBX/ggnu/KE4kQAB7a3Dp8f/YXC1FlUprWmA==}
     engines: {node: '>= 16'}
 
-  chromatic@16.0.0:
-    resolution: {integrity: sha512-O81RVGDXXoreNeG894hjaUx08xep+C/BA6aJNMZkwSjH7Lln8IweZekBpBEoQPNNpjmHyZvcTIwN/aGitdK53Q==}
-    hasBin: true
-    peerDependencies:
-      '@chromatic-com/cypress': ^0.*.* || ^1.0.0
-      '@chromatic-com/playwright': ^0.*.* || ^1.0.0
-    peerDependenciesMeta:
-      '@chromatic-com/cypress':
-        optional: true
-      '@chromatic-com/playwright':
-        optional: true
-
-  chromatic@18.16.0:
-    resolution: {integrity: sha512-GlQHJRdj7GKp5r6W+J3UWVBj5u+8qpi+Sm9cC/8N8Ex8IeY77xOvnqyZHE0LWyoFCm652Ga5BoOWroRxyoqkAw==}
+  chromatic@18.19.1:
+    resolution: {integrity: sha512-ejQXqLqce09Wb1SagdT9/lKKD1nntX2g6Y8ZonBl9y8RftjOTgP22lYmQLHJU0dYssGLWt+PjymlQIM4khAIqw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
     peerDependencies:
@@ -4370,7 +4358,7 @@ snapshots:
   '@chromatic-com/storybook@5.6.1(storybook@10.3.1(@testing-library/dom@10.4.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       '@neoconfetti/react': 1.0.0
-      chromatic: 18.16.0
+      chromatic: 18.19.1
       jsonfile: 6.2.0
       storybook: 10.3.1(@testing-library/dom@10.4.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       strip-ansi: 7.2.0
@@ -6048,9 +6036,7 @@ snapshots:
 
   check-error@2.1.3: {}
 
-  chromatic@16.0.0: {}
-
-  chromatic@18.16.0:
+  chromatic@18.19.1:
     dependencies:
       semver: 7.8.6
 
