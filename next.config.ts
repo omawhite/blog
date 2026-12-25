@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  async rewrites() {
+    // Next.js doesn't serve index.html for folders in public/.
+    return [{ source: "/admin", destination: "/admin/index.html" }];
+  },
 };
 
 const withMDX = createMDX({
