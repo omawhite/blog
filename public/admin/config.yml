@@ -1,0 +1,66 @@
+# Decap CMS configuration: https://decapcms.org/docs/configuration-options/
+backend:
+  name: github
+  repo: omawhite/blog
+  branch: main
+  # Enough for a public repo. Change to "repo" if this repo becomes private.
+  auth_scope: public_repo
+  # main only accepts squash or rebase merges.
+  squash_merges: true
+  preview_context: deploy/netlify
+
+# On localhost, edit the working tree instead of GitHub while `npx decap-server`
+# is running. Ignored everywhere else.
+local_backend: true
+
+# main only accepts pull requests, so each draft is a branch and PR, and
+# "Publish" merges it.
+publish_mode: editorial_workflow
+
+site_url: https://omar.louiswhite.me
+display_url: https://omar.louiswhite.me
+
+media_folder: public/media
+public_folder: /media
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  - name: posts
+    label: Posts
+    label_singular: Post
+    folder: content/posts
+    create: true
+    extension: md
+    format: yaml-frontmatter
+    slug: "{{slug}}"
+    preview_path: blog/{{slug}}
+    sortable_fields: [publishedAt, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - name: publishedAt
+        label: Published at
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
+        time_format: false
+        default: "{{now}}"
+      - name: lastUpdatedAt
+        label: Last updated at
+        widget: datetime
+        format: YYYY-MM-DD
+        date_format: YYYY-MM-DD
+        time_format: false
+        default: ""
+        required: false
+      - { name: summary, label: Summary, widget: string }
+      - name: tags
+        label: Tags
+        label_singular: Tag
+        widget: list
+        required: false
+        hint: Separate tags with commas.
+      - { name: image, label: Image, widget: image, required: false }
+      - { name: body, label: Body, widget: markdown }
