@@ -1,5 +1,9 @@
-import { Clapperboard, Github, Linkedin } from "lucide-react";
 import type React from "react";
+import {
+  GitHubIcon,
+  LetterboxdIcon,
+  LinkedInIcon,
+} from "@/components/ui/brand-icons";
 import { Button } from "@/components/ui/button";
 
 interface SocialLink {
@@ -12,17 +16,17 @@ const socialLinks: SocialLink[] = [
   {
     label: "GitHub",
     href: "https://github.com/omawhite",
-    icon: <Github />,
+    icon: <GitHubIcon />,
   },
   {
     label: "LinkedIn",
     href: "https://linkedin.com/in/omawhite",
-    icon: <Linkedin />,
+    icon: <LinkedInIcon />,
   },
   {
     label: "Letterboxd",
     href: "https://letterboxd.com/omawhite",
-    icon: <Clapperboard />,
+    icon: <LetterboxdIcon />,
   },
 ];
 
