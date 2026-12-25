@@ -140,6 +140,8 @@ publishedAt: "2024-01-15"
 summary: "Brief description"
 lastUpdatedAt: "2024-01-20"  # optional
 image: "/images/post.jpg"     # optional
+tags:                         # optional
+  - "Tag name"
 ---
 ```
 
