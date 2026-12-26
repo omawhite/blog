@@ -7,6 +7,15 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  // The content API is public and read-only, so any site may fetch it.
+  async headers() {
+    return [
+      {
+        source: "/api/:path*",
+        headers: [{ key: "Access-Control-Allow-Origin", value: "*" }],
+      },
+    ];
+  },
 };
 
 const withMDX = createMDX({

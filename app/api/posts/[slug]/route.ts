@@ -1,5 +1,12 @@
-import { getBlogPosts } from "@/lib/blog";
 import { NextResponse } from "next/server";
+import { toApiPost } from "@/lib/api";
+import { getBlogPosts } from "@/lib/blog";
+
+export const dynamic = "force-static";
+
+export function generateStaticParams() {
+  return getBlogPosts().map(({ slug }) => ({ slug }));
+}
 
 export async function GET(
   _request: Request,
@@ -12,9 +19,5 @@ export async function GET(
     return NextResponse.json({ error: "Post not found" }, { status: 404 });
   }
 
-  return NextResponse.json({
-    metadata: post.metadata,
-    slug: post.slug,
-    content: post.content,
-  });
+  return NextResponse.json(toApiPost(post));
 }
