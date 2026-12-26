@@ -20,12 +20,12 @@ const socialLinks: SocialLink[] = [
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/omawhite",
+    href: "https://www.linkedin.com/in/omar-white-29b66ba3/",
     icon: <LinkedInIcon />,
   },
   {
     label: "Letterboxd",
-    href: "https://letterboxd.com/omawhite",
+    href: "https://letterboxd.com/louiswhite3019/",
     icon: <LetterboxdIcon />,
   },
 ];
